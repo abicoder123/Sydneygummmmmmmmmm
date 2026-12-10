@@ -1,7 +1,13 @@
 let count = 0;
 
 function fall() {
+
+
+
   count++;
+
+  document.getElementById("years").innerHTML = count * 7;
+  document.getElementById("counter").innerHTML = count;
 
   document.getElementById("counter").innerHTML = count;
 
