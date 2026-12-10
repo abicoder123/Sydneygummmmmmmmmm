@@ -1,0 +1,59 @@
+body {
+  background-color: rgb(243, 159, 173);
+}
+
+#gumbox {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffca55;
+  padding: 15px;
+  border-radius: 10px;
+  z-index: 1001;
+  width: 250px;
+}
+
+#feedsydneygummmm {
+  position: static;
+  text-align: right;
+  background-color: white;
+  border-radius: 5px;
+  border: transparent;
+  padding: 15px;
+  color: pink;
+  font-size: 30px;
+}
+
+#gd{
+  text-align: right;
+  padding: 4px;
+  color: white;
+  font-size: 30px;
+}
+
+
+#Sydney {
+  position: fixed;
+  bottom: 0px;
+  left: 500px;
+  right: 20px;
+  transform: translateX(-50%);
+  width: 295px;
+  z-index: 999;
+}
+
+#HUGE {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  margin: 0;
+  font-size: 120px;
+  font-weight: 1000;
+  text-align: left;
+  color: #ffca55;
+  text-shadow:
+    4px 4px 0 #f618b3,
+    8px 8px 0 #799be3,
+    12px 12px 0 #73df6f;
+  letter-spacing: 3px;
+}
